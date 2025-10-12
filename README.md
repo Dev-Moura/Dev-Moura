@@ -62,7 +62,7 @@ I'm Michael, a 4th semester software engineering student, a technology and coffe
 
 ## Languages
 
--**English:** Intermediate reading and writing skills
+- **English:** Intermediate reading and writing skills
 - **Portuguese:** Native
 
 
