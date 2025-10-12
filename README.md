@@ -1,36 +1,17 @@
-<h1 align="left">Olá eu sou Michael 🖐</h1>
+## Hello! ✌️ 
 
-### Sobre mim  
-Nascido e criado no Rio de Janeiro (RJ - Brasil). Apaixonado por tecnologia e novas
-experiências. Sou um aprendiz rápido que aprende na prática e muito esforçado e proativo.
-Tenho uma forte dedicação ao trabalho e ideias criativas para soluções inovadoras. 
-Como estudante estou sempre buscando conhecimentos e me especializando, assim, consigo agregar
-muito para minha futura equipe de trabalho. 
+I'm Michael, a 4th semester software engineering student, a technology and coffee lover. Keep scrolling and get know more about what I do.
 
-### Formação  
-- **Cursando Engenharia de Software** – *Descomplica Faculdade Digital*  
-- **Formação Back-End Júnior** – *ONE (Oracle Next Education) pela Alura*  
-- **Alumni Oracle Next Education** (em andamento): Formação em SQL com MySQL Server Oracle, Oracle Cloud Infrastructure e IA Generativa  
+<div align="left">
+  <a href="https://www.linkedin.com/in/michael-de-souza/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="40" alt="Linkedin logo" />
+  <a/>
+  <a href="mailto:michael.moura72@hotmail.com" target="_blank">
+    <img src="https://img.shields.io/badge/Microsoft_Outlook-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white" height="40" alt="outlook logo" />
+  <a/>
+</div>
 
-### Habilidades Técnicas  
-- **Lógica de Programação:** Estruturas de dados, algoritmos, orientação a objetos  
-- **Banco de Dados:** SQL, Oracle, MongoDB (NoSQL)  
-- **Testes:** Unitários, de integração e funcionais  
-- **Versionamento:** Git & GitHub  
-
-### Tecnologias  
-- **Front-End:** HTML5, CSS3, JavaScript, Reactjs, Dart/Flutter
-- **Back-End:** Java, Spring Boot, Node.js, express  
-
-### Soft Skills  
-- **Comunicação:** Escrita, verbal e apresentações claras e objetivas  
-- **Resolução de Problemas:** Análise crítica, criatividade e pensamento lógico  
-- **Aprendizagem Contínua:** Capacidade de absorver novas tecnologias rapidamente e se adaptar às mudanças  
-
-### Idiomas  
-- **Inglês:** Intermediário para leitura e escrita  
-- **Português:** Nativo  
-###
+<br/>
 
 <div align="left">
   <img src="https://github-readme-stats.vercel.app/api?username=Dev-Moura&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=nord&locale=pt-br&hide_border=false&order=1" height="165" alt="stats graph"  />
@@ -38,112 +19,50 @@ muito para minha futura equipe de trabalho.
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Dev-Moura&radius=16&theme=nord&area=true&order=5&custom_title=Gr%C3%A1fico%20de%20Contribui%C3%A7%C3%A3o%20de%20%20Michael%20" height="252" alt="activity-graph graph"  />
 </div>
 
-###
 
-<h1 align="left">Techs que uso</h1>
 
-###
-
-<h2 align="left">Codando e Desenvolvendo</h2>
-
-###
+## Skills
 
 <div align="left">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" height="40" alt="java logo"  />
-
+  <img src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" height="40" alt="HTML" />
+  <img src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" height="40" alt="CSS" />
   <img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" height="40" alt="javascript"  />
-
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" height="40" alt="java logo"  />
+  <img src="https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white" height="40" alt="Node.js" />
   <img src="https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white" height="40" alt="Dart" />
-
   <img src="https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white" height="40" alt="Flutter" />
-
   <img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" height="40" alt="React" />
-
+  <img src="https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white" height="40" alt="Tailwindcss"/>
+  <img src="https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB" height="40" alt="Express.js" />
   <img src="https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34" height="40" alt="Firebase" />
-  
   <img src="https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white" height="40" alt="npm"/>
-  
   <img src="https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white" height="40" alt="Spring logo"  />
-  
   <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=Spring-Security&logoColor=white" height="40" alt="Spring Security logo"  />
-
   <img src="https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=Hibernate&logoColor=white" height="40" alt="Hibernate logo"  />
-
   <img src="https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white" height="40" alt="MongoDB" />
-  
   <img src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white" height="40" alt="MySql logo"  />
-  
   <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" height="40" alt="PostgreSQl logo"  />
-
   <img src="https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white" height="40" alt="SQLite">
-
-
-</div>
-
-###
-
-<h2 align="left">Sistemas</h2>
-
-###
-
-<div align="left">
-
-  
-  <img src="https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black&style=for-the-badge" height="40" alt="linux logo"  />
-
-  <img src="https://img.shields.io/badge/Fedora-294172?style=for-the-badge&logo=fedora&logoColor=white" height="40" alt="fedora logo"  />
-  
-  <img src="https://img.shields.io/badge/Ubuntu-E95420?logo=ubuntu&logoColor=white&style=for-the-badge" height="40" alt="ubuntu logo"  />
-
-  <img src="https://img.shields.io/badge/Debian-A81D33?logo=debian&logoColor=white&style=for-the-badge" height="40" alt="debian logo"  />
-  
-  <img src="https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white&style=for-the-badge" height="40" alt="windows8 logo"  />
-
   <img src="https://img.shields.io/badge/GNU Bash-4EAA25?logo=gnubash&logoColor=white&style=for-the-badge" height="40" alt="bash logo"  />
- 
-
- 
+  <img src="https://img.shields.io/badge/Ubuntu-E95420?logo=ubuntu&logoColor=white&style=for-the-badge" height="40" alt="ubuntu logo"  />
 </div>
 
-###
 
-<h2 align="left">Ambientes de Desenvolvimento</h2>
+## Education
 
-###
+- **Studying Software Engineering** – *Descomplica Faculdade Digital*
+- **Junior Back-End Training** – *ONE (Oracle Next Education) by Alura*
+- **Oracle Next Education Alumni**: Training in SQL with MySQL Server, Oracle Cloud Infrastructure, and Generative AI
 
-<div align="left">
-  <img src="https://img.shields.io/badge/Visual Studio Code-007ACC?logo=visualstudiocode&logoColor=white&style=for-the-badge" height="40" alt="vscode logo"  />
+## Soft Skills
 
-  <img src="https://img.shields.io/badge/IntelliJ IDEA-000000?logo=intellijidea&logoColor=white&style=for-the-badge" height="40" alt="intellij logo"  />
+- **Communication:** Clear and objective written, verbal, and presentation skills
+- **Problem Solving:** Critical analysis, creativity, and logical thinking
+- **Continuous Learning:** Ability to quickly absorb new technologies and adapt to change
 
-  <img src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white&style=for-the-badge" height="40" alt="git logo"  />
-  <a href="https://github.com/Dev-Moura" target="_blank">
-  <img src="https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white&style=for-the-badge" height="40" alt="github logo"  />
-  </a>
-</div>
+## Languages
 
-###
+-**English:** Intermediate reading and writing skills
+- **Portuguese:** Native
 
-<h2 align="left">IA</h2>
-
-###
-
-<div align="left">
-  <img src="https://img.shields.io/badge/chatGPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white)" height="40" alt="Chatgpt logo" />
-</div>
-
-###
-
-<h1 align="left">Contatos</h1>
-
-###
-
-<div align="left">
-  <a href="https://www.linkedin.com/in/michael-de-souza/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="40" alt="Linkedin logo" />
-  <a/>
-  <a href="mailto:michael.moura72@hotmail.com" target="_blank">
-  <img src="https://img.shields.io/badge/Microsoft_Outlook-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white" height="40" alt="outlook logo" />
-  <a/>
-</div>
 
