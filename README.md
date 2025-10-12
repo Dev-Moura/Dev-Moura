@@ -1,6 +1,6 @@
 ## Hello! ✌️ 
 
-I'm Michael, a 4th semester software engineering student, a technology and coffee lover. Keep scrolling and get know more about what I do.
+I'm Michael, a 4th semester software engineering student, tech and coffee lover. Keep scrolling and get know more about what I do.
 
 <div align="left">
   <a href="https://www.linkedin.com/in/michael-de-souza/" target="_blank">
