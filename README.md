@@ -10,6 +10,21 @@ I'm Michael, a 4th semester software engineering student, tech and coffee lover.
     <img src="https://img.shields.io/badge/Microsoft_Outlook-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white" height="40" alt="outlook logo" />
   <a/>
 </div>
+<br/>
+
+<table>
+  <tr>
+    <td>
+    <img height="220em"
+    src="https://github-readme-stats.vercel.app/api?username=Dev-Moura&show_icons=true&theme=default"/>
+    </td>
+    <td>
+    <img height="220em"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dev-Moura&layout=compact&theme=default"/>
+    </td>
+  </tr>
+</table>
+
 
 ## Skills
 
