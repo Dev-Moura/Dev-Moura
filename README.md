@@ -12,7 +12,7 @@ I'm Michael, a 5th semester software engineering student, tech and coffee lover.
 </div>
 <br/>
 
-<table>
+<!-- <table>
   <tr>
     <td>
     <img height="220em"
@@ -23,7 +23,7 @@ I'm Michael, a 5th semester software engineering student, tech and coffee lover.
     src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dev-Moura&layout=compact&theme=default"/>
     </td>
   </tr>
-</table>
+</table> -->
 
 
 ## Skills
